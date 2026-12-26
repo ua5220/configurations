@@ -9,7 +9,7 @@
   "homepage": "https://github.com/davidsneighbour/configurations/tree/main/packages/webpack-config",
   "type": "module",
   "dependencies": {
-    "css-loader": "7.1.4",
+    "css-loader": "7.1.5",
     "html-webpack-plugin": "5.6.7",
     "mini-css-extract-plugin": "2.10.2",
     "postcss-loader": "8.2.1",
