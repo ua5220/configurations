@@ -9,7 +9,7 @@
   "homepage": "https://github.com/davidsneighbour/configurations/tree/main/packages/htmlvalidate-config",
   "dependencies": {
     "axe-core": "4.12.1",
-    "html-validate": "11.5.5"
+    "html-validate": "11.30.0"
   },
   "scripts": {
     "fixpack": "fixpack",
