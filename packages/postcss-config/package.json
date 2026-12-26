@@ -10,7 +10,7 @@
   "type": "module",
   "dependencies": {
     "@davidsneighbour/browserslist-config": "^2026.0.4",
-    "@fullhuman/postcss-purgecss": "8.0.0",
+    "@fullhuman/postcss-purgecss": "9.1.0",
     "autoprefixer": "10.5.2",
     "cssnano": "8.0.2",
     "doiuse": "6.0.6",
