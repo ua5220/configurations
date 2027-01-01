@@ -12,7 +12,7 @@
     "@davidsneighbour/browserslist-config": "^2026.0.4",
     "@fullhuman/postcss-purgecss": "8.0.0",
     "autoprefixer": "10.5.2",
-    "cssnano": "8.0.2",
+    "cssnano": "10.3.0",
     "doiuse": "6.0.6",
     "pixrem": "5.0.0",
     "postcss": "8.5.16",
